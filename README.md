@@ -1,73 +1,40 @@
-<div align="center">
-
 <a href="https://yashgadia.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&height=50&lines=Hi%2C+I'm+Yash+Gadia;Full-stack+developer;I+build+for+the+web%2C+systems+%26+ML" alt="Yash Gadia" />
+  <img src="assets/banner.jpg" alt="Yash Gadia. I build production systems, end to end." width="100%">
 </a>
 
-Full-stack developer &nbsp;·&nbsp; Building the future of logistics @ SpeedoExpress
-<br/>
-B.Tech + M.Tech CS — NIET, Greater Noida (2024–29)
+Full-stack developer, building the future of logistics at [SpeedoExpress](https://www.speedoexpress.org).
+B.Tech + M.Tech in CS at NIET, Greater Noida (2024 to 2029).
 
-<br/>
+[Portfolio](https://yashgadia.vercel.app) · [LinkedIn](https://linkedin.com/in/yashgadia) · [Email](mailto:yash113gadia@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/portfolio-yashgadia.vercel.app-000?style=flat-square&logo=vercel&logoColor=white)](https://yashgadia.vercel.app)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/linkedin-yashgadia-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/yashgadia)&nbsp;
-[![Email](https://img.shields.io/badge/email-yash113gadia@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yash113gadia@gmail.com)
-&nbsp;
-![Profile views](https://komarev.com/ghpvc/?username=yash113gadia&style=flat-square&color=58a6ff&label=profile+views)
+## Shipped
 
-</div>
+<a href="https://www.speedoexpress.org">
+  <img src="assets/speedoexpress.jpg" alt="SpeedoExpress website" width="100%">
+</a>
 
----
+**[SpeedoExpress](https://www.speedoexpress.org)**: local delivery and transport across Delhi NCR. I'm a founding engineer.
 
-### Stack
+<a href="https://www.anvayalabs.in">
+  <img src="assets/anvaya.jpg" alt="Anvaya Labs website" width="100%">
+</a>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61dafb)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000?style=flat-square&logo=three.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+**[Anvaya Labs](https://www.anvayalabs.in)**: web apps, automations and operational platforms for businesses.
 
----
+<a href="https://bitesite.in">
+  <img src="assets/bitesite.jpg" alt="BiteSite website" width="100%">
+</a>
 
-### Projects
+**[BiteSite](https://bitesite.in)**: order from your college canteen ahead of time and collect it when it's ready.
 
-**[codepilot](https://github.com/yash113gadia/codepilot)** &nbsp;·&nbsp; AI coding agent for the terminal. Supports Anthropic, OpenAI, Google, and local Ollama models.
-`typescript` `cli` `ai`
+## Side projects
 
-**[attestr](https://github.com/yash113gadia/attestr)** &nbsp;·&nbsp; Decentralized media authenticator — steganographic watermarking with Ethereum blockchain verification.
-`solidity` `web3` `react`
+- **[codepilot](https://github.com/yash113gadia/codepilot)**: AI coding agent for the terminal. Supports Anthropic, OpenAI, Google, and local Ollama models.
+- **[attestr](https://github.com/yash113gadia/attestr)**: decentralized media authenticator. Steganographic watermarking with Ethereum blockchain verification.
+- **[fittrack](https://github.com/yash113gadia/FitTrack)**: AI nutrition tracker with barcode scanning, photo analysis, and Gemini-powered dietary advice.
+- **[syllabusai](https://github.com/yash113gadia/SyllabusAI)**: paste a syllabus, get a personalised AI study plan with daily schedules.
+- **[attendease](https://github.com/yash113gadia/AttendEase-Web)**: real-time attendance tracking for colleges. Teachers mark attendance live; students see updates instantly.
 
-**[fittrack](https://github.com/yash113gadia/FitTrack)** &nbsp;·&nbsp; AI nutrition tracker with barcode scanning, photo analysis, and Gemini-powered dietary advice.
-`react-native` `expo` `ai`
+## Stack
 
-**[syllabusai](https://github.com/yash113gadia/SyllabusAI)** &nbsp;·&nbsp; Paste a syllabus, get a personalised AI study plan with daily schedules.
-`typescript` `ai` `edtech`
-
-**[attendease](https://github.com/yash113gadia/AttendEase-Web)** &nbsp;·&nbsp; Real-time attendance tracking for colleges. Teachers mark attendance live; students see updates instantly.
-`react` `node` `postgres`
-
-**[portfolio](https://yashgadia.vercel.app)** &nbsp;·&nbsp; 3D animated personal site with custom cursor and scroll-driven animations. React + Three.js. [![live](https://img.shields.io/badge/live-3fb950?style=flat-square)](https://yashgadia.vercel.app)
-`three.js` `react` `animation`
-
----
-
-### Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats-xi-eight-19.vercel.app/api?username=yash113gadia&show_icons=true&hide_title=true&hide_border=true&rank_icon=percentile&theme=github_dark&hide=prs,issues&count_private=true" height="165" />
-&nbsp;
-<img src="https://streak-stats-orcin.vercel.app/?user=yash113gadia&hide_border=true&theme=github-dark&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" height="165" />
-
-<br/>
-
-<img src="https://github-readme-stats-xi-eight-19.vercel.app/api/top-langs/?username=yash113gadia&layout=compact&hide_border=true&theme=github_dark&langs_count=8&count_private=true" height="150" />
-
-</div>
+TypeScript, React, Next.js, Node.js, Python, FastAPI, Three.js, PostgreSQL, MongoDB, Docker, Solidity.
